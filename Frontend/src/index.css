@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+  background: linear-gradient(to bottom right, #f3e8ff, #e0f2ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hide the scrollbar for a cleaner look */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Custom button focus styles */
+.btn-focus:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.5); /* blue-500 with opacity */
+}
